@@ -1,0 +1,46 @@
+{
+	"format_version": "1.21.30",
+	"minecraft:block": {
+		"description": {
+			"identifier": "aga_protection:diamond_protection",
+			"menu_category": { "category": "items", "group": "itemGroup.name.chest" },
+			"states": { "frame:animation": [1, 2, 3, 4, 5], "is:active": [false, true] }
+		},
+		"components": {
+			"minecraft:custom_components": ["aga_protection:diamond"],
+			"minecraft:geometry": {
+				"identifier": "geometry.protection",
+				"bone_visibility": {
+					"react_1": "q.block_state('frame:animation') == 1",
+					"react_2": "q.block_state('frame:animation') == 2",
+					"react_3": "q.block_state('frame:animation') == 3",
+					"react_4": "q.block_state('frame:animation') == 4",
+					"react_5": "q.block_state('frame:animation') == 5"
+				}
+			},
+			"minecraft:material_instances": {
+				"*": "react",
+				"react": { "texture": "diamond_block", "render_method": "blend" },
+				"obsidian": { "texture": "obsidian", "render_method": "blend" },
+				"glass": { "texture": "glass", "render_method": "blend" }
+			},
+			"minecraft:destructible_by_mining": { "seconds_to_destroy": 2.5 },
+			"minecraft:destructible_by_explosion": false,
+			"minecraft:tick": {
+				"interval_range": [1, 1]
+			},
+			"minecraft:redstone_conductivity": {
+				"redstone_conductor": true,
+				"allows_wire_to_step_down": true
+			}
+		},
+		"permutations": [
+			{
+				"condition": "q.block_state('is:active')",
+				"components": {
+					"minecraft:custom_components": ["aga_protection:animate", "aga_protection:diamond"]
+				}
+			}
+		]
+	}
+}
