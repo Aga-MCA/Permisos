@@ -1,0 +1,26 @@
+{
+	"format_version": "1.21.60",
+	"minecraft:block": {
+		"description": {
+			"identifier": "aga_protection:protection_5",
+			"menu_category": { "category": "construction", "group": "aga:itemGroup.name.protections" }
+		},
+		"components": {
+			"tag:aga_protection_radius:5": {},
+			"minecraft:custom_components": ["aga_protection:behavior"],
+			"minecraft:geometry": {
+				"identifier": "minecraft:geometry.full_block"
+			},
+			"minecraft:material_instances": {
+				"*": { "texture": "diamond_block", "render_method": "opaque" }
+			},
+			"tag:minecraft:is_pickaxe_item_destructible": {},
+			"minecraft:destructible_by_mining": { "seconds_to_destroy": 2.5 },
+			"minecraft:destructible_by_explosion": false,
+			"minecraft:tick": {
+				"interval_range": [1, 3],
+				"looping": true
+			}
+		}
+	}
+}

@@ -1,0 +1,18 @@
+{
+	"format_version": 2,
+	"header": {
+		"description": "§l§4Adrian07YT §eAGA§0-§2MCA",
+		"name": "Protecciones",
+		"uuid": "c67683a7-f146-4d16-9ec8-6b7188176282",
+		"version": [4, 0, 0],
+		"min_engine_version": [1, 16, 0]
+	},
+	"modules": [
+		{
+			"description": "",
+			"type": "resources",
+			"uuid": "fe4f2c31-5bef-4251-b0db-40eb37b16df3",
+			"version": [1, 0, 0]
+		}
+	]
+}

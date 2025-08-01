@@ -1,0 +1,6 @@
+aga:protection <method: DA | Dall> - Elimina todas las protecciones
+aga:protection <method: D> - Elimina la proteccion actual
+aga:protection - Muestra un json con las protecciones
+aga:clear - Reinicia el clear
+aga:rules - Establece las reglas del juego
+aga:kit_remove - Hace que el jugador vuelva a obtener el kit inicial cuando entra

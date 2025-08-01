@@ -1,0 +1,58 @@
+tile.aga_protection:protection_admin.ow.name=§6Admin §3Protección\n§2OverWorld§r
+tile.aga_protection:protection_admin.tn.name=§6Admin §3Protección\n§4Nether§r
+tile.aga_protection:protection_admin.te.name=§6Admin §3Protección\n§5End§r
+
+tile.aga_protection:protection_5.name=§bProtección de inicio§r\n\n§5Information:§r\n§7Dimension: §2OverWorld§r\n§7Area: §25x5§r\n\n§9Coloca el bloque para proteger\nun área de 5x5 bloques.§r
+tile.aga_protection:protection_15.name=§bProtección de hierro§r\n\n§5Information:§r\n§7Dimension: §2OverWorld§r\n§7Area: §215x15§r\n\n§9Coloca el bloque para proteger\nun área de 15x15 bloques.§r
+tile.aga_protection:protection_50.name=§bProtección de oro§r\n\n§5Information:§r\n§7Dimension: §2OverWorld§r\n§7Area: §250x50§r\n\n§9Coloca el bloque para proteger\nun área de 50x50 bloques.§r
+tile.aga_protection:protection_80.name=§bProtección de diamante§r\n\n§5Information:§r\n§7Dimension: §2OverWorld§r\n§7Area: §280x80§r\n\n§9Coloca el bloque para proteger\nun área de 80x80 bloques.§r
+tile.aga_protection:protection_110.name=§bProtección de esmeralda§r\n\n§5Information:§r\n§7Dimension: §2OverWorld§r\n§7Area: §2110x110§r\n\n§9Coloca el bloque para proteger\nun área de 110x110 bloques.§r
+
+tile.aga_protection:protection_nether_15.name=§bProtección de arena de almas§r\n\n§5Information:§r\n§7Dimension: §4Nether§r\n§7Area: §415x15§r\n\n§9Coloca el bloque para proteger\nun área de 15x15 bloques.§r
+tile.aga_protection:protection_nether_40.name=§bProtección de piedra luminosa§r\n\n§5Information:§r\n§7Dimension: §4Nether§r\n§7Area: §440x40§r\n\n§9Coloca el bloque para proteger\nun área de 40x40 bloques.§r
+tile.aga_protection:protection_nether_70.name=§bProtección de cuarzo§r\n\n§5Information:§r\n§7Dimension: §4Nether§r\n§7Area: §470x70§r\n\n§9Coloca el bloque para proteger\nun área de 70x70 bloques.§r
+tile.aga_protection:protection_nether_100.name=§bProtección de netherita§r\n\n§5Information:§r\n§7Dimension: §4Nether§r\n§7Area: §4100x100§r\n\n§9Coloca el bloque para proteger\nun área de 100x100 bloques.§r
+
+tile.aga_protection:protection_end_15.name=§bProtección de piedra de end§r\n\n§5Information:§r\n§7Dimension: §dEnd§r\n§7Area: §d15x15§r\n\n§9Coloca el bloque para proteger\nun área de 15x15 bloques.§r
+tile.aga_protection:protection_end_30.name=§bProtección de shulker§r\n\n§5Information:§r\n§7Dimension: §dEnd§r\n§7Area: §d30x30§r\n\n§9Coloca el bloque para proteger\nun área de 30x30 bloques.§r
+tile.aga_protection:protection_end_60.name=§bProtección de cofre de ender§r\n\n§5Information:§r\n§7Dimension: §dEnd§r\n§7Area: §d60x60§r\n\n§9Coloca el bloque para proteger\nun área de 60x60 bloques.§r
+tile.aga_protection:protection_end_90.name=§bProtección de huevo de dragón§r\n\n§5Information:§r\n§7Dimension: §dEnd§r\n§7Area: §d90x90§r\n\n§9Coloca el bloque para proteger\nun área de 90x90 bloques.§r
+
+menu.tienda.protection_5.name=
+menu.tienda.protection_15.name=15x15 §0(§2Overworld§0)§r\n
+menu.tienda.protection_50.name=
+menu.tienda.protection_80.name=
+menu.tienda.protection_110.name=
+
+item.ic:tienda=Tienda
+aga.store.title=Tienda
+aga.store.balance=Tienes $%s
+aga.store.buy=Comprar
+aga.store.sell=Vender
+aga.store.slider.buy=Cantidad a comprar
+aga.store.slider.sell=Cantidad a vender
+aga.store.cancel.buy=Cancelar compra de %s
+aga.store.buy.cancel=Cancelar venta de %s
+aga.store.items.empty=§cNo tienes productos para vender
+aga.store.buy.successful=§aCompraste§r %s x%s §r§acon exito
+aga.store.sell.successful=§aVendiste§r %s x%s §r§acon exito
+aga.store.money.no=§cNo tienes suficiente dinero para comprar§r %s
+
+aga.protections.message.protection.in=§l§6Entraste⏻a la protección de §e%2$s§6.§r
+aga.protections.message.protection.out=§l§cSaliste⏻de la protección de §e%2$s§c.§r
+aga.protections.message.protection.in.you=§l§aEntraste⏻a tu protección.§r
+aga.protections.message.protection.out.you=§l§cSaliste⏻de tu protección.§r
+
+aga.protections.message.protection.in.admin=§l§6Entraste⏻a una protección del servidor.§r
+aga.protections.message.protection.out.admin=§l§cSaliste⏻de una protección del servidor.§r
+
+aga.protections.protection.place=§aColocaste tu protección en:§f %3$s %4$s %5$s§a. §e%1$s §aDisfruta de tu zona.§r
+aga.protections.protection.break=§cDestruiste tu protección en:§f %3$s %4$s %5$s§c. §e%1$s §cQue la suerte te acompañe.§r
+
+aga.protections.error.collision=§6La protección coliciona con la de §e%2$s §aen:§f %3$s %4$s %5$s§6.§r
+aga.protections.error.dimension=§6La protección no se puede poner en esta dimension§r
+
+aga.clear.message.time=§l§cLos items del suelo se eliminaran en %s.§r
+aga.clear.message.delete=§l§aSe eliminaron %s items§r
+aga.clear.message.delete.one=§l§aSe elimino 1 item§r
+aga.actionbar.line=Muertes %s - Dinero %s
